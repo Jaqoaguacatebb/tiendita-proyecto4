@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+polars
+numpy
+apscheduler>=3.10,<4
+pydantic>=2
